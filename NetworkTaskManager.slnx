@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ClassLibrarySerialization/ClassLibrarySerialization.csproj" />
+  <Project Path="CLibraryMyCommand/CLibraryMyCommand.csproj" />
+  <Project Path="CLibraryMyProcess/CLibraryMyProcess.csproj" />
+  <Project Path="NetworkTaskManager/NetworkTaskManager.csproj" />
+  <Project Path="WinForms_Server_TaskManager/WinForms_Server_TaskManager.csproj" />
+</Solution>
